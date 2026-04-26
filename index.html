@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home - Shreyarth University</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: goldenrod;
+        }
+        h1 {
+            color: black;
+            text-align: center;
+            margin-top: 80px;
+        }
+        .logo {
+            width: 150pt;
+            height: 150pt;
+            position: absolute;
+            top: 10px;
+            left: 20px;
+        }
+        .logo1, .logo2, .logo3, .logo4 {
+            width: 60px;
+            height: 50px;
+            margin-right: 30px;
+        }
+        .logo4 { width: 40px; }
+        .menu {
+            list-style: none;
+            background-color: #333;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+        .menu li { float: left; }
+        .menu li a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+        }
+        .menu li a:hover { background-color: #575757; }
+        .main-container {
+            display: flex;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 40px auto;
+        }
+        .left-bar {
+            width: 250px;
+            background: #f0f0f0;
+            border: 2px solid #333;
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+        }
+        .left-bar h2 { margin-top: 0; text-align: center; }
+        .vertical-rectangle {
+            width: 700px;
+            height: 500px;
+            overflow: hidden;
+            border: 4px solid black;
+            background: white;
+        }
+        .vertical-track {
+            display: flex;
+            flex-direction: column;
+            animation: scrollUp 20s linear infinite;
+        }
+        .vertical-track img {
+            width: 100%;
+            height: 300px;
+            margin-bottom: 10px;
+        }
+        @keyframes scrollUp {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(-1200px); }
+        }
+        .right-bar {
+            width: 250px;
+            background: #f0f0f0;
+            border: 2px solid #333;
+            padding: 20px;
+            border-radius: 8px 0 0 8px;
+        }
+        .right-bar h2 { margin-top: 0; text-align: center; }
+        .right-bar ul { padding-left: 20px; }
+        .right-bar li { margin-bottom: 10px; }
+        .header-right {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+        }
+        .header-right .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            margin-left: 10px;
+            text-decoration: none;
+            color: white;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .header-right .login { background-color: #007BFF; }
+        .header-right .login:hover { background-color: #0056b3; }
+        .header-right .register { background-color: #28a745; }
+        .header-right .register:hover { background-color: #1e7e34; }
+        .footer {
+            text-align: center;
+            padding: 15px 0;
+            background-color: #333;
+            color: white;
+            font-size: 14px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <img src="images/logoShrey.png" alt="University Logo" class="logo">
+    <a href="https://www.instagram.com/shreyarth_universityofficial" target="_blank">
+        <img src="images/instagram.png" alt="Instagram" class="logo1">
+    </a>
+    <a href="https://www.facebook.com/Shreyarthuniversity" target="_blank">
+        <img src="images/facebook.png" alt="Facebook" class="logo2">
+    </a>
+    <a href="https://www.youtube.com/@shreyarthuniversity" target="_blank">
+        <img src="images/youtube.png" alt="YouTube" class="logo3">
+    </a>
+    <a href="https://www.linkedin.com/company/shreyarth-university/" target="_blank">
+        <img src="images/linkedin.png" alt="LinkedIn" class="logo4">
+    </a>
+
+    <h1>Welcome to Shreyarth University</h1>
+    <nav>
+        <ul class="menu">
+            <li><a href="#" id="homeLink">Home</a></li>
+            <li><a href="#" id="aboutLink">About</a></li>
+            <li><a href="#" id="servicesLink">Services</a></li>
+            <li><a href="#" id="contactLink">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="header-right">
+        <a href="#" class="btn login">Login</a>
+        <a href="#" class="btn register">Register</a>
+    </div>
+
+    <div class="main-container">
+        <div class="left-bar">
+            <h2>News & Events</h2>
+            <p>📢 Admissions Open</p>
+            <p>📅 Exams Start Mar 20</p>
+            <p>🎓 Results Released</p>
+            <p>🤖 AI Workshop Mar 25</p>
+            <p>🎉 Holi Holiday Mar 12</p>
+            <p>💰 Scholarship Apply Now</p>
+        </div>
+
+        <div class="vertical-rectangle">
+            <div class="vertical-track">
+                <img src="images/Shreyarth.jpeg">
+                <img src="images/Classroom.jpeg">
+                <img src="images/Classroom2.jpeg">
+                <img src="images/Corridor.jpeg">
+                <img src="images/Shreyarth.jpeg">
+                <img src="images/Classroom.jpeg">
+                <img src="images/Classroom2.jpeg">
+                <img src="images/Corridor.jpeg">
+            </div>
+        </div>
+
+        <div class="right-bar">
+            <h2>Quick Links</h2>
+            <ul>
+                <li><a href="#" id="admissionsLink">Admissions</a></li>
+                <li><a href="#" id="departmentsLink">Departments</a></li>
+                <li><a href="#" id="libraryLink">Library</a></li>
+                <li><a href="#" id="moreLink">More</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <footer class="footer">
+        © 2026 Shreyarth University. All rights reserved.
+    </footer>
+
+    <script>
+        document.getElementById("homeLink").addEventListener("click", function() {
+            window.location.href = "index.html";
+        });
+        document.getElementById("aboutLink").addEventListener("click", function() {
+            window.location.href = "pages/about.html";
+        });
+        document.getElementById("servicesLink").addEventListener("click", function() {
+            window.location.href = "pages/services.html";
+        });
+        document.getElementById("contactLink").addEventListener("click", function() {
+            window.location.href = "pages/contact.html";
+        });
+        document.getElementById("admissionsLink").addEventListener("click", function() {
+            window.location.href = "pages/admission.html";
+        });
+        document.getElementById("departmentsLink").addEventListener("click", function() {
+            window.location.href = "pages/department.html";
+        });
+        document.getElementById("libraryLink").addEventListener("click", function() {
+            window.location.href = "pages/library.html";
+        });
+        document.getElementById("moreLink").addEventListener("click", function() {
+            window.location.href = "pages/more.html";
+        });
+        document.querySelector(".login").addEventListener("click", function() {
+            window.location.href = "pages/login.html";
+        });
+        document.querySelector(".register").addEventListener("click", function() {
+            window.location.href = "pages/registration.html";
+        });
+    </script>
+</body>
+</html>
